@@ -1,0 +1,4 @@
+interface:
+  display_name: "Render SVG Layouts"
+  short_description: "Build SVG layouts in Node.js and render crisp PNG assets"
+  default_prompt: "Use $render-svg-layouts to generate a deterministic SVG layout in Node.js and render it to PNG."

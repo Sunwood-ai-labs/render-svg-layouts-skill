@@ -1,0 +1,13 @@
+{
+  "name": "render-svg-layouts-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skill repo for building deterministic SVG layouts in Node.js and rendering them to PNG with @resvg/resvg-js",
+  "scripts": {
+    "demo:card": "node ./scripts/build-demo-card.js",
+    "render:svg": "node ./scripts/render-svg-to-png.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
